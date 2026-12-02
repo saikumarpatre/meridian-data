@@ -73,3 +73,10 @@
 {"at":1796138548927,"id":"CRAFTSMAN-20261130","sym":"CRAFTSMAN","date":"2026-12-01","from":"NEW","to":"WATCHING","reason":"Entry zone ₹11701.89–12150 not reached yet","price":12210}
 {"at":1796138548927,"id":"SONACOMS-20261201","sym":"SONACOMS","date":"2026-12-01","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-01: entry ₹915.36–942.5, stop ₹846.75, target ₹1134","price":942.5}
 {"at":1796138548927,"id":"MANKIND-20261201","sym":"MANKIND","date":"2026-12-01","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-01: entry ₹2687.69–2748.9, stop ₹2457.9, target ₹3330.9","price":2748.9}
+{"at":1796225050721,"id":"ICICIBANK-20261130","sym":"ICICIBANK","date":"2026-12-02","from":"ENTRY TRIGGERED","to":"WITHDRAWN","reason":"Opened at ₹1642, outside the entry zone ₹1645.27–1685.1; not filled","price":1642}
+{"at":1796225050721,"id":"GLAND-20261130","sym":"GLAND","date":"2026-12-02","from":"WATCHING","to":"ENTRY TRIGGERED","reason":"Closed at ₹3443.1, inside the entry zone; fill at the next open","price":3443.1}
+{"at":1796225050721,"id":"LAURUSLABS-20261130","sym":"LAURUSLABS","date":"2026-12-02","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹2529 (reward/risk 2.4)","price":2529}
+{"at":1796225050721,"id":"ETERNAL-20261130","sym":"ETERNAL","date":"2026-12-02","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹372.7 (reward/risk 2.73)","price":372.7}
+{"at":1796225050721,"id":"CRAFTSMAN-20261130","sym":"CRAFTSMAN","date":"2026-12-02","from":"WATCHING","to":"ENTRY TRIGGERED","reason":"Closed at ₹12063, inside the entry zone; fill at the next open","price":12063}
+{"at":1796225050721,"id":"SONACOMS-20261201","sym":"SONACOMS","date":"2026-12-02","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹939.15, inside the entry zone; fill at the next open","price":939.15}
+{"at":1796225050721,"id":"MANKIND-20261201","sym":"MANKIND","date":"2026-12-02","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹2723.1, inside the entry zone; fill at the next open","price":2723.1}
