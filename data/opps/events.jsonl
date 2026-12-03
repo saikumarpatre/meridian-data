@@ -80,3 +80,7 @@
 {"at":1796225050721,"id":"CRAFTSMAN-20261130","sym":"CRAFTSMAN","date":"2026-12-02","from":"WATCHING","to":"ENTRY TRIGGERED","reason":"Closed at ₹12063, inside the entry zone; fill at the next open","price":12063}
 {"at":1796225050721,"id":"SONACOMS-20261201","sym":"SONACOMS","date":"2026-12-02","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹939.15, inside the entry zone; fill at the next open","price":939.15}
 {"at":1796225050721,"id":"MANKIND-20261201","sym":"MANKIND","date":"2026-12-02","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹2723.1, inside the entry zone; fill at the next open","price":2723.1}
+{"at":1796312324252,"id":"GLAND-20261130","sym":"GLAND","date":"2026-12-03","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹3450 (reward/risk 2.14)","price":3450}
+{"at":1796312324252,"id":"CRAFTSMAN-20261130","sym":"CRAFTSMAN","date":"2026-12-03","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹12145 (reward/risk 2.01)","price":12145}
+{"at":1796312324252,"id":"SONACOMS-20261201","sym":"SONACOMS","date":"2026-12-03","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹939 (reward/risk 2.11)","price":939}
+{"at":1796312324252,"id":"MANKIND-20261201","sym":"MANKIND","date":"2026-12-03","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹2725 (reward/risk 2.27)","price":2725}
