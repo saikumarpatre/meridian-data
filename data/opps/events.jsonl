@@ -84,3 +84,5 @@
 {"at":1796312324252,"id":"CRAFTSMAN-20261130","sym":"CRAFTSMAN","date":"2026-12-03","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹12145 (reward/risk 2.01)","price":12145}
 {"at":1796312324252,"id":"SONACOMS-20261201","sym":"SONACOMS","date":"2026-12-03","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹939 (reward/risk 2.11)","price":939}
 {"at":1796312324252,"id":"MANKIND-20261201","sym":"MANKIND","date":"2026-12-03","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹2725 (reward/risk 2.27)","price":2725}
+{"at":1796394516015,"id":"DLF-20261119","sym":"DLF","date":"2026-12-04","from":"WATCHING","to":"EXPIRED","reason":"Entry zone not reached within 10 trading days","price":799}
+{"at":1796394516015,"id":"FLUOROCHEM-20261204","sym":"FLUOROCHEM","date":"2026-12-04","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-04: entry ₹5013.85–5180.3, stop ₹4534.2, target ₹6472.5","price":5180.3}
