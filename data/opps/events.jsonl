@@ -86,3 +86,7 @@
 {"at":1796312324252,"id":"MANKIND-20261201","sym":"MANKIND","date":"2026-12-03","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹2725 (reward/risk 2.27)","price":2725}
 {"at":1796394516015,"id":"DLF-20261119","sym":"DLF","date":"2026-12-04","from":"WATCHING","to":"EXPIRED","reason":"Entry zone not reached within 10 trading days","price":799}
 {"at":1796394516015,"id":"FLUOROCHEM-20261204","sym":"FLUOROCHEM","date":"2026-12-04","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-04: entry ₹5013.85–5180.3, stop ₹4534.2, target ₹6472.5","price":5180.3}
+{"at":1796653987851,"id":"FEDERALBNK-20261120","sym":"FEDERALBNK","date":"2026-12-07","from":"WATCHING","to":"EXPIRED","reason":"Entry zone not reached within 10 trading days","price":358.5}
+{"at":1796653987851,"id":"FLUOROCHEM-20261204","sym":"FLUOROCHEM","date":"2026-12-07","from":"NEW","to":"WATCHING","reason":"Entry zone ₹5013.85–5180.3 not reached yet","price":5397.4}
+{"at":1796653987851,"id":"AXISBANK-20261207","sym":"AXISBANK","date":"2026-12-07","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-07: entry ₹1419.28–1454, stop ₹1272.1, target ₹1817.8","price":1454}
+{"at":1796653987851,"id":"SANSERA-20261207","sym":"SANSERA","date":"2026-12-07","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-07: entry ₹4956.49–5132.6, stop ₹4232, target ₹6933.8","price":5132.6}
