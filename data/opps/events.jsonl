@@ -90,3 +90,9 @@
 {"at":1796653987851,"id":"FLUOROCHEM-20261204","sym":"FLUOROCHEM","date":"2026-12-07","from":"NEW","to":"WATCHING","reason":"Entry zone ₹5013.85–5180.3 not reached yet","price":5397.4}
 {"at":1796653987851,"id":"AXISBANK-20261207","sym":"AXISBANK","date":"2026-12-07","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-07: entry ₹1419.28–1454, stop ₹1272.1, target ₹1817.8","price":1454}
 {"at":1796653987851,"id":"SANSERA-20261207","sym":"SANSERA","date":"2026-12-07","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-07: entry ₹4956.49–5132.6, stop ₹4232, target ₹6933.8","price":5132.6}
+{"at":1796740086460,"id":"PHOENIXLTD-20261130","sym":"PHOENIXLTD","date":"2026-12-08","from":"WATCHING","to":"ENTRY TRIGGERED","reason":"Closed at ₹2273, inside the entry zone; fill at the next open","price":2273}
+{"at":1796740086460,"id":"AXISBANK-20261207","sym":"AXISBANK","date":"2026-12-08","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹1427, inside the entry zone; fill at the next open","price":1427}
+{"at":1796740086460,"id":"SANSERA-20261207","sym":"SANSERA","date":"2026-12-08","from":"NEW","to":"WATCHING","reason":"Entry zone ₹4956.49–5132.6 not reached yet","price":5187.8}
+{"at":1796740086460,"id":"NYKAA-20261208","sym":"NYKAA","date":"2026-12-08","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-08: entry ₹360.7–370.4, stop ₹346.1, target ₹419","price":370.4}
+{"at":1796740086460,"id":"AETHER-20261208","sym":"AETHER","date":"2026-12-08","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-08: entry ₹1896.59–1974.7, stop ₹1565.1, target ₹2793.9","price":1974.7}
+{"at":1796740086460,"id":"DRREDDY-20261208","sym":"DRREDDY","date":"2026-12-08","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-08: entry ₹1416.8–1446.8, stop ₹1348.2, target ₹1644","price":1446.8}
