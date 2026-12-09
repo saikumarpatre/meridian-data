@@ -96,3 +96,10 @@
 {"at":1796740086460,"id":"NYKAA-20261208","sym":"NYKAA","date":"2026-12-08","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-08: entry ₹360.7–370.4, stop ₹346.1, target ₹419","price":370.4}
 {"at":1796740086460,"id":"AETHER-20261208","sym":"AETHER","date":"2026-12-08","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-08: entry ₹1896.59–1974.7, stop ₹1565.1, target ₹2793.9","price":1974.7}
 {"at":1796740086460,"id":"DRREDDY-20261208","sym":"DRREDDY","date":"2026-12-08","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-08: entry ₹1416.8–1446.8, stop ₹1348.2, target ₹1644","price":1446.8}
+{"at":1796828552747,"id":"GLENMARK-20261125","sym":"GLENMARK","date":"2026-12-09","from":"WATCHING","to":"EXPIRED","reason":"Entry zone not reached within 10 trading days","price":3058}
+{"at":1796828552747,"id":"PHOENIXLTD-20261130","sym":"PHOENIXLTD","date":"2026-12-09","from":"ENTRY TRIGGERED","to":"WITHDRAWN","reason":"Opened at ₹2237.8, outside the entry zone ₹2260.07–2331.6; not filled","price":2237.8}
+{"at":1796828552747,"id":"AXISBANK-20261207","sym":"AXISBANK","date":"2026-12-09","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹1435 (reward/risk 2.35)","price":1435}
+{"at":1796828552747,"id":"NYKAA-20261208","sym":"NYKAA","date":"2026-12-09","from":"NEW","to":"WATCHING","reason":"Entry zone ₹360.7–370.4 not reached yet","price":381.4}
+{"at":1796828552747,"id":"AETHER-20261208","sym":"AETHER","date":"2026-12-09","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹1961.2, inside the entry zone; fill at the next open","price":1961.2}
+{"at":1796828552747,"id":"DRREDDY-20261208","sym":"DRREDDY","date":"2026-12-09","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹1444, inside the entry zone; fill at the next open","price":1444}
+{"at":1796828552747,"id":"MCX-20261209","sym":"MCX","date":"2026-12-09","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-09: entry ₹4012.36–4146.9, stop ₹3455, target ₹5530.7","price":4146.9}
