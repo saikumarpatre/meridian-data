@@ -103,3 +103,8 @@
 {"at":1796828552747,"id":"AETHER-20261208","sym":"AETHER","date":"2026-12-09","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹1961.2, inside the entry zone; fill at the next open","price":1961.2}
 {"at":1796828552747,"id":"DRREDDY-20261208","sym":"DRREDDY","date":"2026-12-09","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹1444, inside the entry zone; fill at the next open","price":1444}
 {"at":1796828552747,"id":"MCX-20261209","sym":"MCX","date":"2026-12-09","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-09: entry ₹4012.36–4146.9, stop ₹3455, target ₹5530.7","price":4146.9}
+{"at":1796914820227,"id":"NAVINFLUOR-20261126","sym":"NAVINFLUOR","date":"2026-12-10","from":"WATCHING","to":"EXPIRED","reason":"Entry zone not reached within 10 trading days","price":11450}
+{"at":1796914820227,"id":"NYKAA-20261208","sym":"NYKAA","date":"2026-12-10","from":"WATCHING","to":"ENTRY TRIGGERED","reason":"Closed at ₹370.1, inside the entry zone; fill at the next open","price":370.1}
+{"at":1796914820227,"id":"AETHER-20261208","sym":"AETHER","date":"2026-12-10","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹1960 (reward/risk 2.11)","price":1960}
+{"at":1796914820227,"id":"DRREDDY-20261208","sym":"DRREDDY","date":"2026-12-10","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹1442.1 (reward/risk 2.15)","price":1442.1}
+{"at":1796914820227,"id":"MCX-20261209","sym":"MCX","date":"2026-12-10","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹4100, inside the entry zone; fill at the next open","price":4100}
