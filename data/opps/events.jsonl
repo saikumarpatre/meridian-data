@@ -108,3 +108,7 @@
 {"at":1796914820227,"id":"AETHER-20261208","sym":"AETHER","date":"2026-12-10","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹1960 (reward/risk 2.11)","price":1960}
 {"at":1796914820227,"id":"DRREDDY-20261208","sym":"DRREDDY","date":"2026-12-10","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹1442.1 (reward/risk 2.15)","price":1442.1}
 {"at":1796914820227,"id":"MCX-20261209","sym":"MCX","date":"2026-12-10","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹4100, inside the entry zone; fill at the next open","price":4100}
+{"at":1797000972153,"id":"ANTHEM-20261127","sym":"ANTHEM","date":"2026-12-11","from":"WATCHING","to":"EXPIRED","reason":"Entry zone not reached within 10 trading days","price":1022}
+{"at":1797000972153,"id":"NYKAA-20261208","sym":"NYKAA","date":"2026-12-11","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹368 (reward/risk 2.33)","price":368}
+{"at":1797000972153,"id":"MCX-20261209","sym":"MCX","date":"2026-12-11","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹4049 (reward/risk 2.49)","price":4049}
+{"at":1797000972153,"id":"ICICIBANK-20261211","sym":"ICICIBANK","date":"2026-12-11","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-11: entry ₹1639.33–1674, stop ₹1566.1, target ₹1889.8","price":1674}
