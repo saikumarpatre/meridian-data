@@ -114,3 +114,7 @@
 {"at":1797000972153,"id":"ICICIBANK-20261211","sym":"ICICIBANK","date":"2026-12-11","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-11: entry ₹1639.33–1674, stop ₹1566.1, target ₹1889.8","price":1674}
 {"at":1797260581313,"id":"BOSCHLTD-20261130","sym":"BOSCHLTD","date":"2026-12-14","from":"WATCHING","to":"EXPIRED","reason":"Entry zone not reached within 10 trading days","price":57700}
 {"at":1797260581313,"id":"ICICIBANK-20261211","sym":"ICICIBANK","date":"2026-12-14","from":"NEW","to":"WATCHING","reason":"Entry zone ₹1639.33–1674 not reached yet","price":1678.4}
+{"at":1797346659612,"id":"ICICIBANK-20261211","sym":"ICICIBANK","date":"2026-12-15","from":"WATCHING","to":"ENTRY TRIGGERED","reason":"Closed at ₹1667.5, inside the entry zone; fill at the next open","price":1667.5}
+{"at":1797346659612,"id":"GLENMARK-20261215","sym":"GLENMARK","date":"2026-12-15","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-15: entry ₹2988.02–3083.1, stop ₹2600.2, target ₹4048.9","price":3083.1}
+{"at":1797346659612,"id":"DLF-20261215","sym":"DLF","date":"2026-12-15","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-15: entry ₹791.37–810.25, stop ₹752.25, target ₹926.25","price":810.25}
+{"at":1797346659612,"id":"EICHERMOT-20261215","sym":"EICHERMOT","date":"2026-12-15","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-15: entry ₹8275.56–8460, stop ₹7610.5, target ₹10159","price":8460}
