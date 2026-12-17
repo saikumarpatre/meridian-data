@@ -118,3 +118,11 @@
 {"at":1797346659612,"id":"GLENMARK-20261215","sym":"GLENMARK","date":"2026-12-15","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-15: entry ₹2988.02–3083.1, stop ₹2600.2, target ₹4048.9","price":3083.1}
 {"at":1797346659612,"id":"DLF-20261215","sym":"DLF","date":"2026-12-15","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-15: entry ₹791.37–810.25, stop ₹752.25, target ₹926.25","price":810.25}
 {"at":1797346659612,"id":"EICHERMOT-20261215","sym":"EICHERMOT","date":"2026-12-15","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-15: entry ₹8275.56–8460, stop ₹7610.5, target ₹10159","price":8460}
+{"at":1797531914373,"id":"ICICIBANK-20261211","sym":"ICICIBANK","date":"2026-12-16","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹1654.6 (reward/risk 2.66)","price":1654.6}
+{"at":1797531914373,"id":"GLENMARK-20261215","sym":"GLENMARK","date":"2026-12-16","from":"NEW","to":"WATCHING","reason":"Entry zone ₹2988.02–3083.1 not reached yet","price":3125.2}
+{"at":1797531914373,"id":"DLF-20261215","sym":"DLF","date":"2026-12-16","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹797, inside the entry zone; fill at the next open","price":797}
+{"at":1797531914373,"id":"DLF-20261215","sym":"DLF","date":"2026-12-17","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹796 (reward/risk 2.98)","price":796}
+{"at":1797531914373,"id":"EICHERMOT-20261215","sym":"EICHERMOT","date":"2026-12-16","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹8430, inside the entry zone; fill at the next open","price":8430}
+{"at":1797531914373,"id":"EICHERMOT-20261215","sym":"EICHERMOT","date":"2026-12-17","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹8400 (reward/risk 2.23)","price":8400}
+{"at":1797531914373,"id":"PVRINOX-20261217","sym":"PVRINOX","date":"2026-12-17","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-17: entry ₹1684.32–1740.1, stop ₹1626, target ₹1968.3","price":1740.1}
+{"at":1797531914373,"id":"SUNPHARMA-20261217","sym":"SUNPHARMA","date":"2026-12-17","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-17: entry ₹2030.74–2075, stop ₹1851.5, target ₹2522","price":2075}
