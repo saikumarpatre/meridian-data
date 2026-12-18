@@ -126,3 +126,7 @@
 {"at":1797531914373,"id":"EICHERMOT-20261215","sym":"EICHERMOT","date":"2026-12-17","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹8400 (reward/risk 2.23)","price":8400}
 {"at":1797531914373,"id":"PVRINOX-20261217","sym":"PVRINOX","date":"2026-12-17","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-17: entry ₹1684.32–1740.1, stop ₹1626, target ₹1968.3","price":1740.1}
 {"at":1797531914373,"id":"SUNPHARMA-20261217","sym":"SUNPHARMA","date":"2026-12-17","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-17: entry ₹2030.74–2075, stop ₹1851.5, target ₹2522","price":2075}
+{"at":1797617186654,"id":"FLUOROCHEM-20261204","sym":"FLUOROCHEM","date":"2026-12-18","from":"WATCHING","to":"EXPIRED","reason":"Entry zone not reached within 10 trading days","price":5607.5}
+{"at":1797617186654,"id":"PVRINOX-20261217","sym":"PVRINOX","date":"2026-12-18","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹1712.7, inside the entry zone; fill at the next open","price":1712.7}
+{"at":1797617186654,"id":"SUNPHARMA-20261217","sym":"SUNPHARMA","date":"2026-12-18","from":"NEW","to":"WATCHING","reason":"Entry zone ₹2030.74–2075 not reached yet","price":2170.8}
+{"at":1797617186654,"id":"GROWW-20261218","sym":"GROWW","date":"2026-12-18","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-18: entry ₹238.65–246.12, stop ₹214.75, target ₹308.86","price":246.12}
