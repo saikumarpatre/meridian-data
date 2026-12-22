@@ -130,3 +130,7 @@
 {"at":1797617186654,"id":"PVRINOX-20261217","sym":"PVRINOX","date":"2026-12-18","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹1712.7, inside the entry zone; fill at the next open","price":1712.7}
 {"at":1797617186654,"id":"SUNPHARMA-20261217","sym":"SUNPHARMA","date":"2026-12-18","from":"NEW","to":"WATCHING","reason":"Entry zone ₹2030.74–2075 not reached yet","price":2170.8}
 {"at":1797617186654,"id":"GROWW-20261218","sym":"GROWW","date":"2026-12-18","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-18: entry ₹238.65–246.12, stop ₹214.75, target ₹308.86","price":246.12}
+{"at":1797969309449,"id":"SANSERA-20261207","sym":"SANSERA","date":"2026-12-21","from":"WATCHING","to":"EXPIRED","reason":"Entry zone not reached within 10 trading days","price":5270.6}
+{"at":1797969309449,"id":"DRREDDY-20261208","sym":"DRREDDY","date":"2026-12-21","from":"ACTIVE","to":"STOPPED OUT","reason":"Opened at ₹1345, at or below the stop ₹1348.2 (gap): filled at the open, so the loss is larger than planned","price":1345}
+{"at":1797969309449,"id":"PVRINOX-20261217","sym":"PVRINOX","date":"2026-12-21","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹1704.1 (reward/risk 3.38)","price":1704.1}
+{"at":1797969309449,"id":"GROWW-20261218","sym":"GROWW","date":"2026-12-21","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹240.98, inside the entry zone; fill at the next open","price":240.98}
