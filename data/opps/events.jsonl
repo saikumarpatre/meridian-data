@@ -134,3 +134,5 @@
 {"at":1797969309449,"id":"DRREDDY-20261208","sym":"DRREDDY","date":"2026-12-21","from":"ACTIVE","to":"STOPPED OUT","reason":"Opened at ₹1345, at or below the stop ₹1348.2 (gap): filled at the open, so the loss is larger than planned","price":1345}
 {"at":1797969309449,"id":"PVRINOX-20261217","sym":"PVRINOX","date":"2026-12-21","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹1704.1 (reward/risk 3.38)","price":1704.1}
 {"at":1797969309449,"id":"GROWW-20261218","sym":"GROWW","date":"2026-12-21","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹240.98, inside the entry zone; fill at the next open","price":240.98}
+{"at":1798054541949,"id":"GROWW-20261218","sym":"GROWW","date":"2026-12-22","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹241.72 (reward/risk 2.49)","price":241.72}
+{"at":1798054541949,"id":"DIVISLAB-20261221","sym":"DIVISLAB","date":"2026-12-21","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-21: entry ₹12621.08–12924, stop ₹11201, target ₹16370","price":12924}
