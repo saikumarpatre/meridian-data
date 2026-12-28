@@ -138,3 +138,5 @@
 {"at":1798054541949,"id":"DIVISLAB-20261221","sym":"DIVISLAB","date":"2026-12-21","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-21: entry ₹12621.08–12924, stop ₹11201, target ₹16370","price":12924}
 {"at":1798140658457,"id":"DIVISLAB-20261221","sym":"DIVISLAB","date":"2026-12-22","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹12924, inside the entry zone; fill at the next open","price":12924}
 {"at":1798140658457,"id":"DIVISLAB-20261221","sym":"DIVISLAB","date":"2026-12-23","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹12900 (reward/risk 2.04)","price":12900}
+{"at":1798500077856,"id":"PVRINOX-20261217","sym":"PVRINOX","date":"2026-12-24","from":"ACTIVE","to":"STOPPED OUT","reason":"Low ₹1608.3 reached the stop","price":1626}
+{"at":1798500077856,"id":"NAVINFLUOR-20261224","sym":"NAVINFLUOR","date":"2026-12-24","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-24: entry ₹11680.99–12005, stop ₹10200, target ₹15615","price":12005}
