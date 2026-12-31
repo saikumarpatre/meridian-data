@@ -143,3 +143,5 @@
 {"at":1798577200109,"id":"NAVINFLUOR-20261224","sym":"NAVINFLUOR","date":"2026-12-28","from":"NEW","to":"ENTRY TRIGGERED","reason":"Closed at ₹11908, inside the entry zone; fill at the next open","price":11908}
 {"at":1798661642243,"id":"NAVINFLUOR-20261224","sym":"NAVINFLUOR","date":"2026-12-29","from":"ENTRY TRIGGERED","to":"ACTIVE","reason":"Filled at the open ₹11867 (reward/risk 2.25)","price":11867}
 {"at":1798661642243,"id":"IPCALAB-20261229","sym":"IPCALAB","date":"2026-12-29","from":null,"to":"NEW","reason":"Passed every rule on 2026-12-29: entry ₹1740.96–1798, stop ₹1683.92, target ₹2026.16","price":1798}
+{"at":1798749085607,"id":"GLENMARK-20261215","sym":"GLENMARK","date":"2026-12-30","from":"WATCHING","to":"EXPIRED","reason":"Entry zone not reached within 10 trading days","price":3412.5}
+{"at":1798749085607,"id":"IPCALAB-20261229","sym":"IPCALAB","date":"2026-12-30","from":"NEW","to":"WATCHING","reason":"Entry zone ₹1740.96–1798 not reached yet","price":1819.1}
